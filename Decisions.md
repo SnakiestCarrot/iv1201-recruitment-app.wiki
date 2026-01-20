@@ -15,7 +15,9 @@ We decide to use Java + Spring Boot and Maven as the build tool.
 
 We decide to use Github wiki for the documentation of the project and architectural decisions.
 
-We decide to use the Google Java style guide for our coding conventions. https://google.github.io/styleguide/javaguide.html
+We decide to use the Google Java style guide for coding conventions in Java. https://google.github.io/styleguide/javaguide.html
+
+We decide to use the Google TypeScript style guide for coding conventions in TypeScript. https://google.github.io/styleguide/tsguide.html
 
 We decide to use a Microservice architecture with some preliminary services: Frontend (TypeScript), API Gateway (Spring cloud gateway), Auth (Java/Spring boot), Applications (Java/Spring boot).
 
