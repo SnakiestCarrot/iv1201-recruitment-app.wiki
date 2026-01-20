@@ -27,7 +27,7 @@ We decide to use Heroku for cloud hosting.
 
 We decide to use docker for separation of services.
 
-
+We decide to use VSCode as the main supported IDE of choice, although members are free to choose other IDEs, granted they need to ensure compatability and ease of use by themselves.
 
 
 
