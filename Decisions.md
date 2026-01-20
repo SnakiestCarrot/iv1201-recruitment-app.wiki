@@ -17,7 +17,7 @@ We decide to use Github wiki for the documentation of the project and architectu
 
 We decide to use the Google Java style guide for our coding conventions. https://google.github.io/styleguide/javaguide.html
 
-We decide to use a Microservice architecture with some preliminary services: Frontend (TypeScript), API Gateway (Spring cloud gateway), Auth (Java), Applications (Java).
+We decide to use a Microservice architecture with some preliminary services: Frontend (TypeScript), API Gateway (Spring cloud gateway), Auth (Java/Spring boot), Applications (Java/Spring boot).
 
 We decide to use Github actions for CI/CD in order to have nice integration with our repo.
 
