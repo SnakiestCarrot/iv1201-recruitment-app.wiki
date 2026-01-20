@@ -20,3 +20,5 @@ We decide to use a Microservice architecture with some preliminary services: Fro
 We decide to use Github actions for CI/CD in order to have nice integration with our repo.
 
 We decide to use Heroku for cloud hosting.
+
+We decide to use docker for separation of services.
