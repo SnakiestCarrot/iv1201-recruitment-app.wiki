@@ -10,3 +10,5 @@ We decide to use branches for each new feature when using Git.
 We decide to have code reviews of pull requests made on Github to the repo.
 
 We decide to use Java + Spring Boot and Maven as the build tool.
+
+We decide to use Github wiki for the documentation of the project and architectural decisions.
