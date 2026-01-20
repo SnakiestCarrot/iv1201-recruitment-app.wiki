@@ -1,5 +1,7 @@
 Page for architectural decisions taken during the course by the project group
 
+## Iteration 1
+
 ### 20 January 2026
 
 
@@ -22,3 +24,10 @@ We decide to use Github actions for CI/CD in order to have nice integration with
 We decide to use Heroku for cloud hosting.
 
 We decide to use docker for separation of services.
+
+
+
+
+
+
+## Iteration 2
