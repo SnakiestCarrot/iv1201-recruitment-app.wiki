@@ -33,4 +33,8 @@ We decide to use VSCode as the main supported IDE of choice, although members ar
 
 We decide to use postgreSQL for our databases to each service.
 
+We decide to use docker compose to orchestrate the building and starting of docker containers for the services.
+
+We decide to switch to the Modern TypeScript Strict Standard, instead of the Google TypeScript standard, because the latter was not compatible with our versions of ESLint and Prettier.
+
 ## Iteration 2
