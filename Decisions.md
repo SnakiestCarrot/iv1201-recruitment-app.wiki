@@ -29,7 +29,8 @@ We decide to use docker for separation of services.
 
 We decide to use VSCode as the main supported IDE of choice, although members are free to choose other IDEs, granted they need to ensure compatability and ease of use by themselves.
 
+### 21 January 2026
 
-
+We decide to use postgreSQL for our databases to each service.
 
 ## Iteration 2
