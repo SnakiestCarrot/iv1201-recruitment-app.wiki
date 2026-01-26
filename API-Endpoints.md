@@ -1,11 +1,11 @@
 ## Recruitment
-/api/recruitment/applications
+### /api/recruitment/applications
 
-/api/recruitment/availabilities
+### /api/recruitment/availabilities
 
-/api/recruitment/competences
+### /api/recruitment/competences
 
 ## Auth
-/auth/register
+### /auth/register
 
-/auth/login
+### /auth/login
