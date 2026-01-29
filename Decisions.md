@@ -63,6 +63,8 @@ We decide to use checkstyle for backend service static analysis.
 
 We decide to use Github Pages to host our test coverage reports.
 
+We decided to handle missing usernames by replacing them with emails and handle missing passwords by replacing them with random hashed passwords. A user may reset their password using their email to get access to their account.
+
 ## Iteration 3
 
 
