@@ -58,3 +58,9 @@ We decided to have a simple post-deployment health check that curls the frontend
 We decided to keep all sensitive data like API-keys and such, in github secrets management.
 
 We decided to use checkstyle for backend service static analysis.
+
+## Iteration 3
+
+
+
+## Iteration 4
