@@ -38,3 +38,23 @@ We decide to use docker compose to orchestrate the building and starting of dock
 We decide to switch to the Modern TypeScript Strict Standard, instead of the Google TypeScript standard, because the latter was not compatible with our versions of ESLint and Prettier.
 
 ## Iteration 2
+
+### 26 January 2026
+
+We decide to use AWS to host the deployment since Heroku was not cooperating.
+
+### 28 January 2026
+
+We decide to use Vitest with Happy-DOM, React testing library and Jest-DOM for frontend unit testing.
+
+We decided to split the CI/CD into 3 distinct parts, the frontend CI, the backend CI and the deployment.
+
+We decided to run each CI part on every push to a branch, and the deployment on merges/pushes to main.
+
+We decided to only deploy to AWS, if the 2 CI parts completely pass without issues.
+
+We decided to have a simple post-deployment health check that curls the frontend URL, to check if it gives 200 OK after deployment.
+
+We decided to keep all sensitive data like API-keys and such, in github secrets management.
+
+We decided to use checkstyle for backend service static analysis.
