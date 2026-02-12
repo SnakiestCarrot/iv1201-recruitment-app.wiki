@@ -67,6 +67,10 @@ We decided to handle missing usernames by replacing them with emails and handle 
 
 ## Iteration 3
 
+### 12 February 2026
 
+We decided to use Zod for frontend validation.
+
+We decided to implement saga transactions for the registration of the applicant and recruiter.
 
 ## Iteration 4
