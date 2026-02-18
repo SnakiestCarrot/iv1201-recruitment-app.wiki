@@ -63,14 +63,16 @@ We decide to use checkstyle for backend service static analysis.
 
 We decide to use Github Pages to host our test coverage reports.
 
-We decided to handle missing usernames by replacing them with emails and handle missing passwords by replacing them with random hashed passwords. A user may reset their password using their email to get access to their account.
+We decide to handle missing usernames by replacing them with emails and handle missing passwords by replacing them with random hashed passwords. A user may reset their password using their email to get access to their account.
 
 ## Iteration 3
 
 ### 12 February 2026
 
-We decided to use Zod for frontend validation.
+We decide to use Zod for frontend validation.
 
-We decided to implement saga transactions for the registration of the applicant and recruiter.
+We decide to implement saga transactions for the registration of the applicant and recruiter.
+
+We decide to implement a change email and pnr page to handle the missing email and pnr of some persons in the old database.
 
 ## Iteration 4
