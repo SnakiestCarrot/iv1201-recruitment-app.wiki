@@ -75,6 +75,6 @@ We decide to implement saga transactions for the registration of the applicant a
 
 We decide to implement a change email and pnr page to handle the missing email and pnr of some persons in the old database.
 
-
+We decide to use the cross-browser-testing-checklist.md file to test browsers.
 
 ## Iteration 4
